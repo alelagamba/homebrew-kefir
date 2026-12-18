@@ -1,6 +1,6 @@
 cask "kefir" do
-  version "2026.12.18.5"
-  sha256 "89c93af9442bef68a5cd77b1b45b41bdbcc4d162114b7c8d58017ebcc8b78f36"
+  version "2026.12.18.6"
+  sha256 "669b6b33dd11fb4b79b08419442c0492aed97932789252f828545d113ebc3c63"
 
   url "https://github.com/alelagamba/kefir-releases/releases/download/v#{version}/Kefir-mac-arm64.dmg"
   name "Kefir"
